@@ -10,7 +10,7 @@ export const personalInfo = {
   objective:
     "To leverage advanced geospatial technologies and remote sensing methodologies in addressing pressing environmental challenges from urban green space assessment and carbon sequestration to water quality monitoring using multi-source satellite data, contributing to evidence-based policy decisions and sustainable resource management.",
   researchDomain:
-    "Holding a Doctorate in Geography from the Central University of Haryana, with expertise in urban green spaces, green infrastructure, carbon sequestration, urban heat island dynamics, and climate change adaptation. Currently serving as an ISRO-Junior Research Fellow at IIT (BHU), Varanasi, developing algorithms for water quality monitoring using ground-based instrumentation, UAV-mounted optical sensors, and multi-source satellite data.",
+    "Holding a Doctorate in Geography from the Central University of Haryana, with expertise in urban green spaces, green infrastructure, carbon sequestration, urban heat island dynamics, and climate change adaptation. Currently serving as an ISRO-Junior Research Fellow at IIT (BHU), Varanasi, characterizing groundwater depletion-induced land subsidence as a function of aquifer properties using spaceborne geodetic techniques, DGPS observations, and dual-frequency NISAR data.",
   social: {
     linkedin: "https://www.linkedin.com/in/dr-sourav-bhadwal-b282a6167",
     github: "https://github.com/souravbhadwal9",
@@ -21,7 +21,7 @@ export const personalInfo = {
 };
 
 export const stats = [
-  { value: "9", label: "Publications" },
+  { value: "10", label: "Publications" },
   { value: "2", label: "Book Chapters" },
   { value: "14+", label: "Conferences" },
   { value: "7.5", label: "Top Impact Factor" },
@@ -41,8 +41,8 @@ export const education = [
     degree: "PG Diploma in Geoinformatics",
     year: "2025–2026",
     institution: "Indira Gandhi National Open University (IGNOU)",
-    details: "Awaiting Result",
-    grade: null,
+    details: null,
+    grade: "First Division",
     icon: "🗺️",
   },
   {
@@ -147,14 +147,24 @@ export const skills = {
 export const experience = [
   {
     role: "Junior Research Fellow (JRF)",
-    period: "Jan 2026 – Present",
+    period: "Oct 2026 – Present",
+    project:
+      "Characterization of Groundwater Depletion Induced Land Subsidence as a Function of Aquifer Properties by Spaceborne Geodetic Techniques including DGPS Observation and Dual Frequency NISAR",
+    organization: "Department of Civil Engineering, Indian Institute of Technology (BHU), Varanasi, Uttar Pradesh",
+    fileNo: "",
+    fundedBy: "ISRO",
+    color: "emerald",
+    current: true,
+  },
+  {
+    role: "Junior Research Fellow (JRF)",
+    period: "Jan 2026 – Sep 2026",
     project:
       "Development of Algorithms for Water Quality Monitoring Using Ground Instrumentation and Optical Sensors Onboard Unmanned Aerial Vehicles (UAVs) and Satellite Data",
     organization: "Department of Civil Engineering, Indian Institute of Technology (BHU), Varanasi, Uttar Pradesh",
     fileNo: "",
     fundedBy: "ISRO",
     color: "emerald",
-    current: true,
   },
   {
     role: "Research Assistant",
@@ -228,22 +238,13 @@ export const publications: {
       status: "Under Review",
     },
     {
-      authors: "Manish Kumar, Naresh Kumar, Neeraj Singh, Sourav Bhadwal",
-      year: "2026",
-      title:
-        "Hydrochemical Analysis and Associated Health Risk Assessment of Groundwater Quality of Hisar District of Haryana, India",
-      journal: "CLEAN – Soil, Air, Water",
-      impactFactor: 2.0,
-      status: "Under Review",
-    },
-    {
       authors: "Sourav Bhadwal, Manish Kumar, Yining Wang, & Ryo Kohsaka",
       year: "2026",
       title:
         "Modelling Urban Environmental Stress and Green Space Vulnerability in India's Capital City Using a DPSIR-Integrated Predictive Simulation Framework",
-      journal: "Sustainable Cities and Society",
-      impactFactor: 13.3,
-      status: "Submitted",
+      journal: "Environmental and Sustainability Indicators",
+      impactFactor: 5.5,
+      status: "Under Review",
     },
     {
       authors: "Anamika Joshi, Manish Kumar, Syed Irtiza Majid, Sourav Bhadwal, Akash Tiwari",
@@ -275,6 +276,15 @@ export const publications: {
       impactFactor: 7.5,
       jcr: "Q1",
       doi: "https://doi.org/10.1016/j.uclim.2025.102736",
+    },
+    {
+      authors: "Manish Kumar, Naresh Kumar, Neeraj Singh, Sourav Bhadwal",
+      year: "2026",
+      title:
+        "Hydrochemical Analysis and Associated Health Risk Assessment of Groundwater Quality of Hisar District of Haryana, India",
+      journal: "CLEAN – Soil, Air, Water",
+      impactFactor: 2.0,
+      status: "Accepted for Publication",
     },
     {
       authors: "Manish Kumar, Naresh Kumar, Neeraj Singh, Sourav Bhadwal",
